@@ -22,11 +22,11 @@ Rutas de entrada: `/` (visitante y comensal) y `/local/carta` (panel del local).
 
 | HU | Historia | Responsable | Carpeta | Estado |
 |---|---|---|---|---|
-| HU-1 | Cuenta y acceso | _(completar)_ | `src/features/hu1-cuenta` | Pantallas provisionales |
-| HU-2 | Local y carta | _(completar)_ | `src/features/hu2-local` | Implementada |
+| HU-1 | Cuenta y acceso | _(Sergio Aguilar)_ | `src/features/hu1-cuenta` | Pantallas provisionales |
+| HU-2 | Local y carta | _(Luis Ardiles)_ | `src/features/hu2-local` | Implementada |
 | HU-3 | Catálogo y carrito | _(Yuri Chavez)_ | `src/features/hu3-catalogo` | Pantallas provisionales |
 | HU-4 | Pedidos | _(Francesca Zamora)_ | `src/features/hu4-pedidos` | Pantallas provisionales |
-| HU-5 | Bandeja del local | _(completar)_ | `src/features/hu5-bandeja` | Pantallas provisionales |
+| HU-5 | Bandeja del local | _(Facundo Aguero)_ | `src/features/hu5-bandeja` | Pantallas provisionales |
 
 El grupo tiene 5 integrantes: HU-6 (valoraciones) y HU-7 (métricas y administración) no se desarrollan.
 
